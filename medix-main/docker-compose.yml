@@ -1,0 +1,67 @@
+# Docker Compose — MediLink AI (Medix + RAG Service)
+# Extends existing infrastructure with the RAG pre-diagnosis microservice.
+
+version: '3.8'
+
+services:
+  # ─── Existing Backend ────────────────────────────────────────
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=development
+      - MONGODB_URI=${MONGODB_URI:-mongodb://mongo:27017/carechain-passport}
+      - JWT_SECRET=${JWT_SECRET:-dev-secret-change-in-production}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - RAG_SERVICE_URL=http://rag-service:8001
+      - FRONTEND_URL=http://localhost:3000
+    depends_on:
+      - mongo
+      - rag-service
+    restart: unless-stopped
+
+  # ─── Existing Frontend ───────────────────────────────────────
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:5000
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  # ─── MongoDB ─────────────────────────────────────────────────
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    restart: unless-stopped
+
+  # ─── NEW: RAG Pre-Diagnosis Microservice ─────────────────────
+  rag-service:
+    build: ./rag-service
+    ports:
+      - "8001:8001"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - NCBI_API_KEY=${NCBI_API_KEY:-}
+      - FAISS_INDEX_PATH=/data/pubmed_faiss.index
+      - ENTAILMENT_THRESHOLD=${ENTAILMENT_THRESHOLD:-0.70}
+      - FRONTEND_URL=http://localhost:3000
+      - BACKEND_URL=http://backend:5000
+    volumes:
+      - pubmed-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  mongo-data:
+  pubmed-data:

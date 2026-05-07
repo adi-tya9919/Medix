@@ -1,0 +1,291 @@
+﻿  Γû▓ Next.js 14.2.35
+  - Environments: .env.local
+
+   Linting and checking validity of types ...
+   Creating an optimized production build ...
+node.exe : <w> [webpack.cach
+e.PackFileCacheStrategy] 
+Skipped not serializable 
+cache item 'Compilation/modu
+les|C:\Users\Garvi\Desktop\M
+EDIX\carechain-passport\fron
+tend\node_modules\next\dist\
+build\webpack\loaders\css-lo
+ader\src\index.js??ruleSet[1
+].rules[7].oneOf[14].use[1]!
+C:\Users\Garvi\Desktop\MEDIX
+\carechain-passport\frontend
+\node_modules\next\dist\buil
+d\webpack\loaders\postcss-lo
+ader\src\index.js??ruleSet[1
+].rules[7].oneOf[14].use[2]!
+C:\Users\Garvi\Desktop\MEDIX
+\carechain-passport\frontend
+\styles\globals.css': No 
+serializer registered for 
+PostCSSSyntaxError
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (<w> [  
+  webpack.ca...tCSSSyntax   
+ Error:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+<w> while serializing webpac
+k/lib/cache/PackFileCacheStr
+ategy.PackContentItems -> 
+webpack/lib/NormalModule -> 
+webpack/lib/ModuleBuildError
+ -> PostCSSSyntaxError
+Failed to compile.
+
+./styles/globals.css:210:5
+Syntax error: C:\Users\Garvi
+\Desktop\MEDIX\carechain-pas
+sport\frontend\styles\global
+s.css @apply should not be 
+used with the 'group' 
+utility
+
+ [90m 208 | [39m  [90m/* 
+===== PHOTO UPLOAD ===== 
+*/[39m
+ [90m 209 | [39m  
+[33m.photo-upload[39m 
+[33m{[39m
+[1m[31m>[39m[22m[90m 
+210 | [39m    
+[36m@apply[39m relative 
+w-32 h-32 rounded-full 
+border-4 border-indigo-200 
+overflow-hidden 
+cursor-pointer group 
+transition-all duration-300 
+hover[33m:[39mborder-indig
+o-400[33m;[39m
+ [90m     | [39m    
+[1m[31m^[39m[22m
+ [90m 211 | [39m  
+[33m}[39m
+ [90m 212 | [39m
+
+./styles/globals.css
+Syntax error: C:\Users\Garvi
+\Desktop\MEDIX\carechain-pas
+sport\frontend\styles\global
+s.css @apply should not be 
+used with the 'group' 
+utility (210:5)
+
+ [90m 208 | [39m  [90m/* 
+===== PHOTO UPLOAD ===== 
+*/[39m
+ [90m 209 | [39m  
+[33m.photo-upload[39m 
+[33m{[39m
+[1m[31m>[39m[22m[90m 
+210 | [39m    
+[36m@apply[39m relative 
+w-32 h-32 rounded-full 
+border-4 border-indigo-200 
+overflow-hidden 
+cursor-pointer group 
+transition-all duration-300 
+hover[33m:[39mborder-indig
+o-400[33m;[39m
+ [90m     | [39m    
+[1m[31m^[39m[22m
+ [90m 211 | [39m  
+[33m}[39m
+ [90m 212 | [39m
+
+    at tryRunOrWebpackError 
+(C:\Users\Garvi\Desktop\MEDI
+X\carechain-passport\fronten
+d\node_modules\next\dist\com
+piled\webpack\bundle5.js:28:
+312989)
+    at 
+__webpack_require_module__ (
+C:\Users\Garvi\Desktop\MEDIX
+\carechain-passport\frontend
+\node_modules\next\dist\comp
+iled\webpack\bundle5.js:28:1
+31165)
+    at __nested_webpack_requ
+ire_153728__ (C:\Users\Garvi
+\Desktop\MEDIX\carechain-pas
+sport\frontend\node_modules\
+next\dist\compiled\webpack\b
+undle5.js:28:130607)
+    at C:\Users\Garvi\Deskto
+p\MEDIX\carechain-passport\f
+rontend\node_modules\next\di
+st\compiled\webpack\bundle5.
+js:28:131454
+    at symbolIterator (C:\Us
+ers\Garvi\Desktop\MEDIX\care
+chain-passport\frontend\node
+_modules\next\dist\compiled\
+neo-async\async.js:1:14444)
+    at done (C:\Users\Garvi\
+Desktop\MEDIX\carechain-pass
+port\frontend\node_modules\n
+ext\dist\compiled\neo-async\
+async.js:1:14824)
+    at Hook.eval [as 
+callAsync] (eval at create (
+C:\Users\Garvi\Desktop\MEDIX
+\carechain-passport\frontend
+\node_modules\next\dist\comp
+iled\webpack\bundle5.js:13:2
+8858), <anonymous>:15:1)
+    at 
+Hook.CALL_ASYNC_DELEGATE 
+[as _callAsync] (C:\Users\Ga
+rvi\Desktop\MEDIX\carechain-
+passport\frontend\node_modul
+es\next\dist\compiled\webpac
+k\bundle5.js:13:26012)
+    at C:\Users\Garvi\Deskto
+p\MEDIX\carechain-passport\f
+rontend\node_modules\next\di
+st\compiled\webpack\bundle5.
+js:28:130328
+    at symbolIterator (C:\Us
+ers\Garvi\Desktop\MEDIX\care
+chain-passport\frontend\node
+_modules\next\dist\compiled\
+neo-async\async.js:1:14402)
+-- inner error --
+Syntax error: C:\Users\Garvi
+\Desktop\MEDIX\carechain-pas
+sport\frontend\styles\global
+s.css @apply should not be 
+used with the 'group' 
+utility (210:5)
+
+ [90m 208 | [39m  [90m/* 
+===== PHOTO UPLOAD ===== 
+*/[39m
+ [90m 209 | [39m  
+[33m.photo-upload[39m 
+[33m{[39m
+[1m[31m>[39m[22m[90m 
+210 | [39m    
+[36m@apply[39m relative 
+w-32 h-32 rounded-full 
+border-4 border-indigo-200 
+overflow-hidden 
+cursor-pointer group 
+transition-all duration-300 
+hover[33m:[39mborder-indig
+o-400[33m;[39m
+ [90m     | [39m    
+[1m[31m^[39m[22m
+ [90m 211 | [39m  
+[33m}[39m
+ [90m 212 | [39m
+
+    at Object.<anonymous> (C
+:\Users\Garvi\Desktop\MEDIX\
+carechain-passport\frontend\
+node_modules\next\dist\build
+\webpack\loaders\css-loader\
+src\index.js??ruleSet[1].rul
+es[7].oneOf[14].use[1]!C:\Us
+ers\Garvi\Desktop\MEDIX\care
+chain-passport\frontend\node
+_modules\next\dist\build\web
+pack\loaders\postcss-loader\
+src\index.js??ruleSet[1].rul
+es[7].oneOf[14].use[2]!C:\Us
+ers\Garvi\Desktop\MEDIX\care
+chain-passport\frontend\styl
+es\globals.css:1:7)
+    at C:\Users\Garvi\Deskto
+p\MEDIX\carechain-passport\f
+rontend\node_modules\next\di
+st\compiled\webpack\bundle5.
+js:28:922493
+    at Hook.eval [as call] 
+(eval at create (C:\Users\Ga
+rvi\Desktop\MEDIX\carechain-
+passport\frontend\node_modul
+es\next\dist\compiled\webpac
+k\bundle5.js:13:28636), 
+<anonymous>:7:1)
+    at Hook.CALL_DELEGATE 
+[as _call] (C:\Users\Garvi\D
+esktop\MEDIX\carechain-passp
+ort\frontend\node_modules\ne
+xt\dist\compiled\webpack\bun
+dle5.js:13:25906)
+    at C:\Users\Garvi\Deskto
+p\MEDIX\carechain-passport\f
+rontend\node_modules\next\di
+st\compiled\webpack\bundle5.
+js:28:131198
+    at tryRunOrWebpackError 
+(C:\Users\Garvi\Desktop\MEDI
+X\carechain-passport\fronten
+d\node_modules\next\dist\com
+piled\webpack\bundle5.js:28:
+312943)
+    at 
+__webpack_require_module__ (
+C:\Users\Garvi\Desktop\MEDIX
+\carechain-passport\frontend
+\node_modules\next\dist\comp
+iled\webpack\bundle5.js:28:1
+31165)
+    at __nested_webpack_requ
+ire_153728__ (C:\Users\Garvi
+\Desktop\MEDIX\carechain-pas
+sport\frontend\node_modules\
+next\dist\compiled\webpack\b
+undle5.js:28:130607)
+    at C:\Users\Garvi\Deskto
+p\MEDIX\carechain-passport\f
+rontend\node_modules\next\di
+st\compiled\webpack\bundle5.
+js:28:131454
+    at symbolIterator (C:\Us
+ers\Garvi\Desktop\MEDIX\care
+chain-passport\frontend\node
+_modules\next\dist\compiled\
+neo-async\async.js:1:14444)
+
+Generated code for C:\Users\
+Garvi\Desktop\MEDIX\carechai
+n-passport\frontend\node_mod
+ules\next\dist\build\webpack
+\loaders\css-loader\src\inde
+x.js??ruleSet[1].rules[7].on
+eOf[14].use[1]!C:\Users\Garv
+i\Desktop\MEDIX\carechain-pa
+ssport\frontend\node_modules
+\next\dist\build\webpack\loa
+ders\postcss-loader\src\inde
+x.js??ruleSet[1].rules[7].on
+eOf[14].use[2]!C:\Users\Garv
+i\Desktop\MEDIX\carechain-pa
+ssport\frontend\styles\globa
+ls.css
+
+Import trace for requested 
+module:
+./styles/globals.css
+
+
+> Build failed because of 
+webpack errors

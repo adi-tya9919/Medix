@@ -1,0 +1,33 @@
+{
+    "name": "carechain-passport-frontend",
+    "version": "1.0.0",
+    "description": "Frontend for MEDIX - Patient medical records platform",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "@tanstack/react-query": "^5.8.4",
+        "axios": "^1.6.0",
+        "chart.js": "^4.5.1",
+        "date-fns": "^2.30.0",
+        "html5-qrcode": "^2.3.8",
+        "next": "^14.0.3",
+        "react": "^18.2.0",
+        "react-chartjs-2": "^5.3.1",
+        "react-dom": "^18.2.0",
+        "react-icons": "^4.12.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.9.0",
+        "@types/react": "^18.2.37",
+        "@types/react-dom": "^18.2.15",
+        "autoprefixer": "^10.4.16",
+        "eslint": "^8.53.0",
+        "eslint-config-next": "^14.0.3",
+        "postcss": "^8.4.31",
+        "tailwindcss": "^3.3.5"
+    }
+}

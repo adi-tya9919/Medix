@@ -1,0 +1,682 @@
+{
+  "users": [
+    {
+      "_id": "admin-user-id",
+      "name": "Admin User",
+      "email": "admin@medix.com",
+      "password": "password123",
+      "role": "admin",
+      "pulseId": "PULSE-ADMIN",
+      "accessCode": "MX-ADMIN1",
+      "dateOfBirth": "1980-01-01T00:00:00.000Z",
+      "gender": "Other",
+      "bloodGroup": "O+",
+      "country": "IN",
+      "countryCode": "+91",
+      "emergencyContact": {
+        "name": "Admin HQ",
+        "phone": "000-000-0000",
+        "countryCode": "+91"
+      },
+      "createdAt": "2026-04-21T16:00:18.412Z"
+    },
+    {
+      "_id": "hospital-user-id",
+      "name": "City Hospital",
+      "email": "hospital@medix.com",
+      "password": "password123",
+      "role": "doctor",
+      "pulseId": "PULSE-HOSPITAL",
+      "accessCode": "MX-HOSPTL",
+      "dateOfBirth": "1990-01-01T00:00:00.000Z",
+      "gender": "Other",
+      "bloodGroup": "O+",
+      "country": "IN",
+      "countryCode": "+91",
+      "emergencyContact": {
+        "name": "Hospital Admin",
+        "phone": "111-111-1111",
+        "countryCode": "+91"
+      },
+      "createdAt": "2026-04-21T16:00:18.412Z"
+    },
+    {
+      "email": "test@example.com",
+      "password": "123456",
+      "name": "a",
+      "dateOfBirth": "2026-01-27",
+      "gender": "Male",
+      "bloodGroup": "A+",
+      "emergencyContact": {
+        "name": "ww",
+        "relationship": "Parent",
+        "phone": "123124324"
+      },
+      "pulseId": "PULSE-TEST",
+      "_id": "01e93355-292f-444d-ad46-9c0fe12373ae",
+      "qrCodeUrl": "data:image/png;base64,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"
+    },
+    {
+      "email": "test@gmail.com",
+      "password": "123456",
+      "name": "i",
+      "dateOfBirth": "2026-01-28",
+      "gender": "Male",
+      "bloodGroup": "A-",
+      "emergencyContact": {
+        "name": "1",
+        "relationship": "rt",
+        "phone": "9876546789"
+      },
+      "country": "India",
+      "countryCode": "+91",
+      "height": 175,
+      "weight": 55,
+      "pulseId": "PULSE-552BFD6A",
+      "role": "patient",
+      "_id": "0d9d2077-3663-46f1-8115-7442517267b7",
+      "qrCodeUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAAEsCAYAAAB5fY51AAAAAklEQVR4AewaftIAAApVSURBVO3BgZEcSZIEQbeQ5p9lfzCQdS8JVGMCa6r0l0jSAhNJWmIiSUtMJGmJiSQtMZGkJSaStMREkpaYSNISE0laYiJJS0wkaYmJJC0xkaQlJpK0xCe/Aci/om3eAORJ29wA8oa2uQXkpG1uATlpmxMgT9rm24CctM0TIP+KtrkxkaQlJpK0xESSlphI0hITSVpiIklLfPKStvlpgNwCctI239Y2t4DcAnLSNidATtrmDW3zBMgb2ubb2uanAfKnTSRpiYkkLTGRpCUmkrTERJKWmEjSEhNJWuKTvwTIG9rm24D8K4A8aZsTIN8G5KRtlAB5Q9t820SSlphI0hITSVpiIklLTCRpiYkkLfGJflvbnAD5G4CctM0tICdtcwLkBMiTtjkBcgLkSducAHlD2+jeRJKWmEjSEhNJWmIiSUtMJGmJiSQt8Yl+LCC32uYnaZufBshJ25wA0d8xkaQlJpK0xESSlphI0hITSVpiIklLTCRpiU/+krb5L2ibJ0ButM0TICdtcwLkSdvcAHLSNk+A3GibnwbISdu8oW3+FRNJWmIiSUtMJGmJiSQtMZGkJSaStMQnLwGiBMiTtjkBsgmQk7Y5AfKkbU6A3AJy0jabAPkvmEjSEhNJWmIiSUtMJGmJiSQtMZGkJT75DW3zX9E239Y2J0CetM0JkFtAtgDypG1OgJy0zRMgb2ib/7qJJC0xkaQlJpK0xESSlphI0hITSVpiIklLfPKXADlpm1tA/hVAvq1tvq1tngD5SYA8aZsbQJ60zQmQn6Zt/rSJJC0xkaQlJpK0xESSlphI0hITSVrik98A5KRtnrTNt7XNCZC/AciNtnkC5KRtToA8aRs9A/JtbXMC5EnbnAA5aZsnQE7a5sZEkpaYSNISE0laYiJJS0wkaYmJJC3xyW9om1tA3tA2J0Butc0JkFtt84a2OQFyC8hJ25wAOWmbTdrmDUCeADlpm5O2eQJki4kkLTGRpCUmkrTERJKWmEjSEhNJWmIiSUt88huAnLTNrbZ5Q9ucAPkbgLyhbW60zRMgN9rmVtucADlpm1ttcwvISductM0bgDxpmxMgJ0C+bSJJS0wkaYmJJC0xkaQlJpK0xESSlqC/5AVAbrXNLSBvaJsTILfa5gTIG9rmDUButM0bgDxpmzcA+ba2uQXkpG1+kokkLTGRpCUmkrTERJKWmEjSEhNJWuKTv6RtToDcapsbQJ4AOWmbEyBPgNxomydAbgB50jYnbXMC5A1ATtrmCZCTttkEyEnbPGmbEyAnbfMEyEnb3JhI0hITSVpiIklLTCRpiYkkLTGRpCUmkrTEJ78ByEnbPAFyo22eALnRNm9omydATtrmBMiTtvk2ICdtcwvISdvcapsTIG9omxMgt9rmBMi/YiJJS0wkaYmJJC0xkaQlJpK0xESSlqC/5BKQN7TNCZAnbfMGIDfa5g1AbrXNCZAnbbMFkFtt8wYg39Y2T4CctM0JkCdt86dNJGmJiSQtMZGkJSaStMREkpaYSNISn/xjgNxom1ttcwvIT9I2T4D8aW3zhrZ5AuQGkFttcwvISdvcaps3ADlpmxsTSVpiIklLTCRpiYkkLTGRpCUmkrTERJKW+OQlbfMEyBva5tuAnLTNG9rmCZAbQJ60zQ0gJ0Butc0JkCdt85MAuQXkpG2eALnRNk+A/GkTSVpiIklLTCRpiYkkLTGRpCUmkrTEJ39J27wByI22edI2J0BOgNxqmxMgT9rmDUD+tLZ5AuQNQE7a5g1A3tA2/wUTSVpiIklLTCRpiYkkLTGRpCUmkrTEJy8B8qRtToDcaps3AHlD25wAOWmbJ0BO2uakbZ4AOWmbn6RtngD5tra5BeQEyBva5gTIt00kaYmJJC0xkaQlJpK0xESSlphI0hL0lywC5A1t8wTISdvcAnLSNidAnrTNCZCTtnkC5Nva5gTIrbb5NiAnbfMEyEnb3AJy0jY/yUSSlphI0hITSVpiIklLTCRpiYkkLTGRpCU++YGAnLTNEyAnbXMC5BaQk7Z50jYnQE7a5gmQk7Y5AfKkbf40IJsAudU2bwBy0jZ/A5CTtrkxkaQlJpK0xESSlphI0hITSVpiIklLfPIbgNxqm5O2eQOQW21zA8iTttkEyEnb3GibN7TNEyAnbfPTtM0JkBMgT9rmBMittvnTJpK0xESSlphI0hITSVpiIklLTCRpCfpLLgH5trZ5A5A3tM0TICdtcwLkSducAHlD29wA8oa2uQXkp2mbEyAnbfMEyEnbnAC51TY3JpK0xESSlphI0hITSVpiIklLTCRpiYkkLUF/yQuAPGmbEyC32uYEyBva5tuA3GqbW0D+tLZ5AuRG2zwBcqNt3gDkDW3zBMhJ2/wkE0laYiJJS0wkaYmJJC0xkaQlJpK0xCcvaZsnQN4A5KRtbgE5AXKrbd7QNidA3tA2N4D8S4CctM1J29wCcgLkSducADlpmydATtrmxkSSlphI0hITSVpiIklLTCRpiYkkLUF/ySUg/4q2uQXkpG2eALnRNj8NkBtt8wTIjbZ5AuSkbW4BeUPb/CRAbrXNjYkkLTGRpCUmkrTERJKWmEjSEhNJWmIiSUt88hva5g1ATtrmCZCTtjkB8qRtvq1tbgG50TZPgJy0zU8C5A1A3tA2T4CctM0tICdtc9I23zaRpCUmkrTERJKWmEjSEhNJWmIiSUvQX3IJyBva5haQG23zBiA/Tdt8G5CTtnkC5KRtNgHy07TNDSC32ubGRJKWmEjSEhNJWmIiSUtMJGmJiSQtQX+J/icgJ21zAuRJ25wA+ba2eQLkRtvcAvJtbfMGICdt8wYgt9rmFpCTtrkxkaQlJpK0xESSlphI0hITSVpiIklLTCRpiU9+A5B/RdvcAnILyEnbnAB5A5BvA/KkbU6AvAHIrbZ5A5CTtnkDkJO2+baJJC0xkaQlJpK0xESSlphI0hITSVrik5e0zU8D5A1tcwLkSdvcaJsnQH4SILeAnLTNTwPkDW3zbW1zAuTbJpK0xESSlphI0hITSVpiIklLTCRpiU/+EiBvaJs3tM0JkJO2eQOQJ21zAuSkbZ4AOWmbG0BuAXlD25wAeQOQv6FttphI0hITSVpiIklLTCRpiYkkLTGRpCUmkrTEJ/qrgJy0zUnbPAFy0ja32uYEyEnbvKFt3gDk29rmDUBuAbnVNn/aRJKWmEjSEhNJWmIiSUtMJGmJiSQt8Yn+X4AoAXIDyK22uQHkb2ibEyAnQJ60zRuAvAHISdvcmEjSEhNJWmIiSUtMJGmJiSQtMZGkJT75S9pmk7Z5Q9ucALnVNidATtrmVtucADlpm1tAbrXNDSBPgHwbkJO2eQLkpG1+kokkLTGRpCUmkrTERJKWmEjSEhNJWmIiSUt88hIg/xVA3tA2P03bfBuQk7a5BeSkbX4aICdt89MAOWmbGxNJWmIiSUtMJGmJiSQtMZGkJSaStAT9JZK0wESSlphI0hITSVpiIklLTCRpiYkkLTGRpCUmkrTERJKWmEjSEhNJWmIiSUtMJGmJ/wO828CRO3nZUgAAAABJRU5ErkJggg=="
+    },
+    {
+      "email": "test_1769863087481@medix.com",
+      "password": "password123",
+      "name": "Test User",
+      "dateOfBirth": "1990-01-01",
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "emergencyContact": {
+        "name": "Emergency",
+        "phone": "1234567890"
+      },
+      "pulseId": "PULSE-B7865EAF",
+      "role": "patient",
+      "_id": "4f864a88-8865-49ee-9b20-66e469bedfa6",
+      "qrCodeUrl": "data:image/png;base64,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"
+    },
+    {
+      "email": "test2@example.com",
+      "password": "asdfgh",
+      "name": "FF",
+      "dateOfBirth": "2006-04-07",
+      "gender": "Male",
+      "bloodGroup": "B-",
+      "phone": "989898989898",
+      "countryCode": "+91",
+      "country": "IN",
+      "height": 175,
+      "weight": 86,
+      "preferredLanguage": "en",
+      "emergencyContact": {
+        "name": "pp",
+        "relationship": "Spouse",
+        "phone": "987654321234567",
+        "countryCode": "+91"
+      },
+      "pulseId": "PULSE-246D43FB",
+      "accessCode": "MX-KB4A87",
+      "role": "patient",
+      "_id": "11214a6f-f7c4-48c8-83ad-98aaeed596d3",
+      "qrCodeUrl": "data:image/png;base64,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",
+      "qrExpiresAt": null
+    },
+    {
+      "email": "AA@gmail.com",
+      "password": "123456",
+      "name": "12",
+      "dateOfBirth": "2006-04-04",
+      "gender": "Male",
+      "bloodGroup": "O-",
+      "phone": "123445664",
+      "countryCode": "+91",
+      "country": "IN",
+      "height": 175,
+      "weight": 83,
+      "preferredLanguage": "en",
+      "emergencyContact": {
+        "name": "AA",
+        "relationship": "Spouse",
+        "phone": "8874523112",
+        "countryCode": "+91"
+      },
+      "pulseId": "PULSE-C2B336A2",
+      "accessCode": "MX-ARYCNZ",
+      "role": "patient",
+      "_id": "fd4368e4-375a-4e4d-bd2e-b38fc1bcca8e",
+      "qrCodeUrl": "data:image/png;base64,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",
+      "qrExpiresAt": null
+    },
+    {
+      "email": "AA23@gmail.com",
+      "password": "123456",
+      "name": "12",
+      "dateOfBirth": "2006-04-04",
+      "gender": "Male",
+      "bloodGroup": "O-",
+      "phone": "123445664",
+      "countryCode": "+91",
+      "country": "IN",
+      "height": 175,
+      "weight": 83,
+      "preferredLanguage": "en",
+      "emergencyContact": {
+        "name": "AAws",
+        "relationship": "Spouse",
+        "phone": "8874523112",
+        "countryCode": "+91"
+      },
+      "pulseId": "PULSE-77552FE9",
+      "accessCode": "MX-ZVYNXQ",
+      "role": "patient",
+      "_id": "2a1c11da-577d-45ff-88f4-a7ff11a90aa4",
+      "qrCodeUrl": "data:image/png;base64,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",
+      "qrExpiresAt": null
+    },
+    {
+      "email": "W@gmail.com",
+      "password": "123456",
+      "name": "12",
+      "dateOfBirth": "2026-04-15",
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "phone": "",
+      "countryCode": "+91",
+      "country": "IN",
+      "preferredLanguage": "en",
+      "emergencyContact": {
+        "name": "qwertyu",
+        "relationship": "Sibling",
+        "phone": "1456787654",
+        "countryCode": "+91"
+      },
+      "pulseId": "PULSE-CD32C2C4",
+      "accessCode": "MX-PXEDB5",
+      "role": "patient",
+      "_id": "1d3fedb1-8fa7-4575-8279-44f5ac41503e",
+      "qrCodeUrl": "data:image/png;base64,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",
+      "qrExpiresAt": null
+    },
+    {
+      "email": "o@test.com",
+      "password": "123456",
+      "name": "456",
+      "dateOfBirth": "2026-04-23",
+      "gender": "Male",
+      "bloodGroup": "AB+",
+      "phone": "",
+      "countryCode": "+91",
+      "country": "IN",
+      "preferredLanguage": "en",
+      "emergencyContact": {
+        "name": "werty",
+        "relationship": "Parent",
+        "phone": "23456789",
+        "countryCode": "+91"
+      },
+      "pulseId": "PULSE-A0665EA6",
+      "accessCode": "MX-PQHNJA",
+      "role": "patient",
+      "_id": "a81f855c-710c-454e-8e8a-e167cd3481f9",
+      "qrCodeUrl": "data:image/png;base64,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",
+      "qrExpiresAt": null
+    }
+  ],
+  "medicalrecords": [
+    {
+      "userId": "admin-user-id",
+      "fileName": "Dummy_Diabetes_Lab_Report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1769245372/medical-records/PULSE-ADMIN/xtarl5h2lsrzn5ngseek.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/PULSE-ADMIN/xtarl5h2lsrzn5ngseek",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-01-24T09:02:52.822Z",
+      "_id": "55334c0a-9fb5-4026-8b7f-1a37786271e0",
+      "extractedText": "Simulated extraction due to AI unavailability.",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Type 2 Diabetes Mellitus",
+          "Hyperglycemia"
+        ],
+        "medications": [
+          {
+            "name": "Metformin",
+            "dosage": "500mg",
+            "frequency": "Twice daily with meals"
+          },
+          {
+            "name": "Glipizide",
+            "dosage": "5mg",
+            "frequency": "Once daily"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "Type 2 Diabetes"
+        ],
+        "emergencySummary": "Patient shows signs of hyperglycemia. Blood sugar monitoring required. No immediate ketoacidosis risk observed.",
+        "doctorSummary": "Patient presents with elevated HbA1c (8.5%). Diagnosis of Type 2 Diabetes confirmed. Initiating oral hypoglycemic therapy.",
+        "patientExplanation": "You have Type 2 Diabetes, which means your blood sugar is too high. You need to take your medication regularly and watch your diet.",
+        "riskLevel": "RED",
+        "riskFactors": [
+          "Critical medical condition detected",
+          "Severe allergy documented",
+          "Potential drug interactions identified"
+        ],
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    },
+    {
+      "userId": "admin-user-id",
+      "fileName": "Dummy_Lab_Report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1769247526/medical-records/PULSE-ADMIN/rbwjwgykza39s1utitpd.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/PULSE-ADMIN/rbwjwgykza39s1utitpd",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-01-24T09:38:46.992Z",
+      "_id": "3c6e3a2c-4cb4-4267-a278-489c86d25fee",
+      "extractedText": "Simulated extraction due to AI unavailability.",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Vitamin D Deficiency",
+          "Iron Deficiency Anemia"
+        ],
+        "medications": [
+          {
+            "name": "Cholecalciferol",
+            "dosage": "50000 IU",
+            "frequency": "Weekly"
+          },
+          {
+            "name": "Ferrous Sulfate",
+            "dosage": "325mg",
+            "frequency": "Once daily"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "None mentioned"
+        ],
+        "emergencySummary": "Labs show significant anemia and vitamin deficiency. Non-emergency.",
+        "doctorSummary": "CBC shows low Hemoglobin (10.5 g/dL) and Serum Ferritin (15 ng/mL). 25-OH Vitamin D is low (18 ng/mL). Supplementation required.",
+        "patientExplanation": "Your blood test shows you are low on Iron and Vitamin D. You need to take supplements to boost your energy and bone health.",
+        "riskLevel": "YELLOW",
+        "riskFactors": [
+          "Severe allergy documented",
+          "Potential drug interactions identified"
+        ],
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    },
+    {
+      "userId": "01e93355-292f-444d-ad46-9c0fe12373ae",
+      "fileName": "Dummy_Lab_Report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1769534336/medical-records/undefined/kr5u4joaj9fuas4xzmvq.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/undefined/kr5u4joaj9fuas4xzmvq",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-01-27T17:18:58.170Z",
+      "_id": "e46a5d0c-bfa1-4bb0-a568-ecc9ac80e127",
+      "extractedText": "Simulated extraction due to AI unavailability.",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Vitamin D Deficiency",
+          "Iron Deficiency Anemia"
+        ],
+        "medications": [
+          {
+            "name": "Cholecalciferol",
+            "dosage": "50000 IU",
+            "frequency": "Weekly"
+          },
+          {
+            "name": "Ferrous Sulfate",
+            "dosage": "325mg",
+            "frequency": "Once daily"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "None mentioned"
+        ],
+        "emergencySummary": "Labs show significant anemia and vitamin deficiency. Non-emergency.",
+        "doctorSummary": "CBC shows low Hemoglobin (10.5 g/dL) and Serum Ferritin (15 ng/mL). 25-OH Vitamin D is low (18 ng/mL). Supplementation required.",
+        "patientExplanation": "Your blood test shows you are low on Iron and Vitamin D. You need to take supplements to boost your energy and bone health.",
+        "riskLevel": "YELLOW",
+        "riskFactors": [
+          "Severe allergy documented",
+          "Potential drug interactions identified"
+        ],
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    },
+    {
+      "userId": "01e93355-292f-444d-ad46-9c0fe12373ae",
+      "fileName": "Dummy_Diabetes_Lab_Report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1769534101/medical-records/undefined/lguauc11tef0k3viqopu.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/undefined/lguauc11tef0k3viqopu",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-01-27T17:15:02.708Z",
+      "_id": "0c331d61-4b6a-453d-bb77-079abc0009e4",
+      "extractedText": "Simulated extraction due to AI unavailability.",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Type 2 Diabetes Mellitus",
+          "Hyperglycemia"
+        ],
+        "medications": [
+          {
+            "name": "Metformin",
+            "dosage": "500mg",
+            "frequency": "Twice daily with meals"
+          },
+          {
+            "name": "Glipizide",
+            "dosage": "5mg",
+            "frequency": "Once daily"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "Type 2 Diabetes"
+        ],
+        "emergencySummary": "Patient shows signs of hyperglycemia. Blood sugar monitoring required. No immediate ketoacidosis risk observed.",
+        "doctorSummary": "Patient presents with elevated HbA1c (8.5%). Diagnosis of Type 2 Diabetes confirmed. Initiating oral hypoglycemic therapy.",
+        "patientExplanation": "You have Type 2 Diabetes, which means your blood sugar is too high. You need to take your medication regularly and watch your diet.",
+        "riskLevel": "RED",
+        "riskFactors": [
+          "Critical medical condition detected",
+          "Severe allergy documented",
+          "Potential drug interactions identified"
+        ],
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    },
+    {
+      "userId": "0d9d2077-3663-46f1-8115-7442517267b7",
+      "fileName": "Dummy_Diabetes_Lab_Report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1769605084/medical-records/PULSE-552BFD6A/wab8uuuamuisfm3rxs8s.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/PULSE-552BFD6A/wab8uuuamuisfm3rxs8s",
+      "documentType": "lab-report",
+      "processingStatus": "processing",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-01-28T12:58:05.277Z",
+      "_id": "f991e558-fa8d-4c16-a8af-e3b4fb6e2366"
+    },
+    {
+      "userId": "0d9d2077-3663-46f1-8115-7442517267b7",
+      "fileName": "Dummy_Diabetes_Lab_Report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1769610098/medical-records/PULSE-552BFD6A/mrvmqeqyecrokx8vefpd.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/PULSE-552BFD6A/mrvmqeqyecrokx8vefpd",
+      "documentType": "lab-report",
+      "processingStatus": "processing",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-01-28T14:21:40.275Z",
+      "_id": "7ad85a17-a58f-43fe-a4e4-ac63819e4e19"
+    },
+    {
+      "userId": "admin-user-id",
+      "fileName": "demo_medical_report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1770572033/medical-records/PULSE-ADMIN/hc9nh2y9xyo2qahnnyni.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/PULSE-ADMIN/hc9nh2y9xyo2qahnnyni",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-02-08T17:33:54.831Z",
+      "_id": "b267c84b-1253-4fcd-8d39-598ef20bace4",
+      "extractedText": "AI unavailable for direct file analysis. Please try extracting text locally or uploading a clearer image.",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Common Cold",
+          "Mild Dehydration"
+        ],
+        "medications": [
+          {
+            "name": "Paracetamol",
+            "dosage": "500mg",
+            "frequency": "Twice a day"
+          },
+          {
+            "name": "Oral Rehydration Salts",
+            "dosage": "1 sachet",
+            "frequency": "As needed"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "None mentioned"
+        ],
+        "emergencySummary": "Patient presents with symptoms of common cold and mild dehydration. No immediate emergency risk detected.",
+        "doctorSummary": "Clinical findings suggest a viral upper respiratory tract infection. Recommend rest and hydration.",
+        "patientExplanation": "You have a common cold and need to drink more fluids. Take your medicine as prescribed and rest.",
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    },
+    {
+      "userId": "admin-user-id",
+      "fileName": "demo_medical_report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1770827440/medical-records/PULSE-ADMIN/gw8gnhewvfp2tpcyhpqf.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/PULSE-ADMIN/gw8gnhewvfp2tpcyhpqf",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-02-11T16:30:42.185Z",
+      "_id": "8f6821f5-5fad-401a-b853-7f8584a7a465",
+      "extractedText": "Mock OCR text",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Common Cold",
+          "Mild Dehydration"
+        ],
+        "medications": [
+          {
+            "name": "Paracetamol",
+            "dosage": "500mg",
+            "frequency": "Twice a day"
+          },
+          {
+            "name": "Oral Rehydration Salts",
+            "dosage": "1 sachet",
+            "frequency": "As needed"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "None mentioned"
+        ],
+        "emergencySummary": "Patient presents with symptoms of common cold and mild dehydration. No immediate emergency risk detected.",
+        "doctorSummary": "Clinical findings suggest a viral upper respiratory tract infection. Recommend rest and hydration.",
+        "patientExplanation": "You have a common cold and need to drink more fluids. Take your medicine as prescribed and rest.",
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    },
+    {
+      "userId": "11214a6f-f7c4-48c8-83ad-98aaeed596d3",
+      "fileName": "Dummy_Diabetes_Lab_Report.pdf",
+      "fileUrl": "https://res.cloudinary.com/dfj5fe0e7/image/upload/v1771235523/medical-records/PULSE-246D43FB/xzrljaaytp8yjomu8ana.pdf",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "medical-records/PULSE-246D43FB/xzrljaaytp8yjomu8ana",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-02-16T09:52:05.105Z",
+      "_id": "18049ccb-6270-43d9-87a3-10382ef94be5",
+      "extractedText": "Mock OCR text",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Type 2 Diabetes Mellitus",
+          "Hyperglycemia"
+        ],
+        "medications": [
+          {
+            "name": "Metformin",
+            "dosage": "500mg",
+            "frequency": "Twice daily with meals"
+          },
+          {
+            "name": "Glipizide",
+            "dosage": "5mg",
+            "frequency": "Once daily"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "Type 2 Diabetes"
+        ],
+        "emergencySummary": "Patient shows signs of hyperglycemia. Blood sugar monitoring required. No immediate ketoacidosis risk observed.",
+        "doctorSummary": "Patient presents with elevated HbA1c (8.5%). Diagnosis of Type 2 Diabetes confirmed. Initiating oral hypoglycemic therapy.",
+        "patientExplanation": "You have Type 2 Diabetes, which means your blood sugar is too high. You need to take your medication regularly and watch your diet.",
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    },
+    {
+      "userId": "admin-user-id",
+      "fileName": "demo_medical_report (1).pdf",
+      "fileUrl": "https://via.placeholder.com/500x600.png?text=Mock+Upload+Image",
+      "fileType": "pdf",
+      "cloudinaryPublicId": "mock_1776791729397",
+      "documentType": "lab-report",
+      "processingStatus": "completed",
+      "uploadedBy": "patient",
+      "uploadDate": "2026-04-21T17:15:29.398Z",
+      "_id": "5d61689d-aca7-49c6-be22-8713b1ba6db2",
+      "extractedText": "Mock OCR text",
+      "aiAnalysis": {
+        "diagnoses": [
+          "Common Cold",
+          "Mild Dehydration"
+        ],
+        "medications": [
+          {
+            "name": "Paracetamol",
+            "dosage": "500mg",
+            "frequency": "Twice a day"
+          },
+          {
+            "name": "Oral Rehydration Salts",
+            "dosage": "1 sachet",
+            "frequency": "As needed"
+          }
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "surgeries": [],
+        "chronicConditions": [
+          "None mentioned"
+        ],
+        "emergencySummary": "Patient presents with symptoms of common cold and mild dehydration. No immediate emergency risk detected.",
+        "doctorSummary": "Clinical findings suggest a viral upper respiratory tract infection. Recommend rest and hydration.",
+        "patientExplanation": "You have a common cold and need to drink more fluids. Take your medicine as prescribed and rest.",
+        "drugInteractions": [
+          "None identified"
+        ]
+      },
+      "aiProcessed": true
+    }
+  ],
+  "consents": [],
+  "accesslogs": [
+    {
+      "userId": "01e93355-292f-444d-ad46-9c0fe12373ae",
+      "accessType": "emergency-view",
+      "accessedBy": {
+        "name": "Emergency Responder",
+        "role": "emergency"
+      },
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "timestamp": "2026-01-27T17:30:58.230Z",
+      "_id": "06613b0c-5473-4bb9-8e27-638616945003"
+    },
+    {
+      "userId": "01e93355-292f-444d-ad46-9c0fe12373ae",
+      "accessType": "emergency-view",
+      "accessedBy": {
+        "name": "Emergency Responder",
+        "role": "emergency"
+      },
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "timestamp": "2026-01-27T17:30:58.234Z",
+      "_id": "8f343d38-8093-4afd-800f-6e9b3b5d381d"
+    },
+    {
+      "userId": "admin-user-id",
+      "accessType": "emergency-view",
+      "accessedBy": {
+        "name": "Emergency Responder",
+        "role": "emergency"
+      },
+      "ipAddress": "::ffff:127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "timestamp": "2026-02-11T16:31:36.885Z",
+      "_id": "55180445-722b-4dee-86c5-9265e43fae51"
+    },
+    {
+      "userId": "admin-user-id",
+      "accessType": "emergency-view",
+      "accessedBy": {
+        "name": "Emergency Responder",
+        "role": "emergency"
+      },
+      "ipAddress": "::ffff:127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "timestamp": "2026-02-11T16:31:36.894Z",
+      "_id": "93fd29bf-77f0-490f-adbf-d34bd4368588"
+    }
+  ]
+}
